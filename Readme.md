@@ -1,6 +1,6 @@
 # Mental Health & Wellness Marketplace - Backend
 
-A Spring Boot application that powers a mental health practitioner marketplace. This backend manages user authentication, practitioner verification, and therapy session scheduling.
+A Spring Boot application that powers a health practitioner wellness marketplace. This backend manages user authentication, practitioner verification, and therapy session scheduling.
 
 ## Features
 
