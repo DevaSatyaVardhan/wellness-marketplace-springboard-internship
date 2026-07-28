@@ -8,12 +8,12 @@ A Spring Boot application that powers a health practitioner wellness marketplace
 - **JWT-based Security**: Secure login and registration for Patients and Practitioners.
 - **Role Management**: Distinguishes between Patients, Practitioners, and Admins.
 
-### Practitioner Management (Task B-6)
+### Practitioner Management 
 - **Profile Creation**: Practitioners can set up profiles with license numbers and specializations.
 - **Verification System**: Admin or automated processes can verify practitioner licenses (Pending/Verified/Rejected).
 - **Verified Listings**: Optimized API endpoint (`/api/practitioner/verified`) to fetch only verified professionals for patients to browse.
 
-### Therapy Sessions (Task DB-4)
+### Therapy Sessions 
 - **Session Management**: Database schema and entity support for booking therapy appointments.
 - **Status Tracking**: Sessions can be tracked as `booked`, `completed`, or `cancelled`.
 - **Linked Records**: Direct relationships between Patients, Practitioners, and their Session history.
